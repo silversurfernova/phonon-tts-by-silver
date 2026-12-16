@@ -26,11 +26,11 @@ object ShareAudio {
 
     fun uri(file: File): Uri = Uri.parse("content://$AUTHORITY/${Uri.encode(file.name)}")
 
-    /** "Silver's Voice - first words of the text.m4a" */
+    /** "Phonon - first words of the text.m4a" */
     fun fileName(text: String): String {
         val words = text.replace(Regex("[^\\p{L}\\p{N} ]"), " ").trim()
             .split(Regex("\\s+")).take(6).joinToString(" ").take(40).trim()
-        return if (words.isEmpty()) "Silver's Voice.m4a" else "Silver's Voice - $words.m4a"
+        return if (words.isEmpty()) "Phonon.m4a" else "Phonon - $words.m4a"
     }
 
     /** Encodes a 16-bit PCM WAV as AAC-LC in an MP4 container. */

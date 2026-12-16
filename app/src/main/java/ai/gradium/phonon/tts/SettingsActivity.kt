@@ -68,7 +68,7 @@ class SettingsActivity : Activity() {
         }
 
         // Header
-        column.addView(text("Silver's Voice", 30f, TEXT, bold = true))
+        column.addView(text("Phonon TTS by Silver", 30f, TEXT, bold = true))
         status = text("", 14f, MUTED).apply { setPadding(0, dp(2), 0, dp(16)) }
         column.addView(status)
 
@@ -439,7 +439,7 @@ class SettingsActivity : Activity() {
                 if (saveMode) {
                     Toast.makeText(
                         this,
-                        if (saved != null) "Saved to Music/Silver's Voice: ${out.name}" else "Couldn't save the file",
+                        if (saved != null) "Saved to Music/Phonon: ${out.name}" else "Couldn't save the file",
                         Toast.LENGTH_LONG
                     ).show()
                     return@runOnUiThread
@@ -456,13 +456,13 @@ class SettingsActivity : Activity() {
         }
     }
 
-    /** Copies the file into Music/Silver's Voice (shared storage, no permission needed on Android 10+). */
+    /** Copies the file into Music/Phonon (shared storage, no permission needed on Android 10+). */
     private fun saveToMusic(file: java.io.File): android.net.Uri? {
         if (android.os.Build.VERSION.SDK_INT >= 29) {
             val values = android.content.ContentValues().apply {
                 put(android.provider.MediaStore.MediaColumns.DISPLAY_NAME, file.name)
                 put(android.provider.MediaStore.MediaColumns.MIME_TYPE, "audio/mp4")
-                put(android.provider.MediaStore.MediaColumns.RELATIVE_PATH, "Music/Silver's Voice")
+                put(android.provider.MediaStore.MediaColumns.RELATIVE_PATH, "Music/Phonon")
                 put(android.provider.MediaStore.MediaColumns.IS_PENDING, 1)
             }
             val uri = contentResolver.insert(

@@ -6,9 +6,9 @@ This app is a modified version of the Android engine app in Gradium's xn-ptts pr
   Code license: MIT OR Apache-2.0 (LICENSE-MIT, LICENSE-APACHE)
 
 Changes from the original: a settings screen with a voice picker (voices grouped by accent),
-voice preview, a speaking-speed setting (Sonic time-stretch plus the model's duration
-conditioner, through a new ptts_set_condition engine call), sharing and saving spoken text as an
-audio file, 160 catalog voices bundled, its own app name and ID, and builds for
+voice preview, a speaking-speed setting for every app (Sonic time-stretch, which keeps the
+pitch), cleaning of copied text before it is read, sharing and saving spoken text as an audio
+file, a new ptts_set_condition engine call (sets a model conditioner such as duration_delta), 160 catalog voices bundled, its own app name and ID, and builds for
 arm64-v8a, armeabi-v7a, x86_64 and x86.
 
 Bundled model and voices (app/src/main/assets/model):

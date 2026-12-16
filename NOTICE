@@ -1,0 +1,25 @@
+Silver's Voice
+An Android text-to-speech engine built on Gradium's Phonon.
+
+This app is a modified version of the Android engine app in Gradium's xn-ptts project:
+  https://github.com/gradium-ai/xn-ptts (version 0.8.5, commit 8ca8cb0)
+  Code license: MIT OR Apache-2.0 (LICENSE-MIT, LICENSE-APACHE)
+
+Changes from the original: a settings screen with a voice picker (voices grouped by accent),
+voice preview, a speaking-speed setting (Sonic time-stretch plus the model's duration
+conditioner, through a new ptts_set_condition engine call), sharing and saving spoken text as an
+audio file, 160 catalog voices bundled, its own app name and ID, and builds for
+arm64-v8a, armeabi-v7a, x86_64 and x86.
+
+Bundled model and voices (app/src/main/assets/model):
+  Phonon 31m English, https://huggingface.co/gradium/phonon-31m-en, Apache-2.0
+  (see app/src/main/assets/model/LICENSE-phonon)
+  Phonon voice catalog, https://huggingface.co/gradium/phonon-voices, Apache-2.0
+  Phonon builds on Pocket TTS and the Mimi codec, developed by Kyutai.
+
+Sonic (app/src/main/java/sonic/Sonic.java): Copyright 2010, 2011 Bill Cox,
+  https://github.com/waywardgeek/sonic, Apache-2.0
+JNA: https://github.com/java-native-access/jna, Apache-2.0 / LGPL-2.1
+
+Silver's Voice is not made, endorsed or supported by Gradium or Kyutai.
+"Phonon" is used only to name the model this app runs.

@@ -1,0 +1,115 @@
+diff --git a/ptts-ffi/include/ptts.h b/ptts-ffi/include/ptts.h
+index 089cf0a..c82a3ec 100644
+--- a/ptts-ffi/include/ptts.h
++++ b/ptts-ffi/include/ptts.h
+@@ -50,6 +50,9 @@ const char *ptts_languages(const PttsHandle *h);
+ /// Sample at `temperature` from the next ptts_speak on: higher varies more, 0 removes the
+ /// randomness. The default is the model's. False for a negative, infinite or NaN temperature.
+ bool ptts_set_temperature(PttsHandle *h, float temperature);
++/// Set a conditioner by name from the next ptts_speak on, e.g. duration_delta: negative speaks
++/// faster, positive slower, 0 is the default. False for an unknown name or a non-finite value.
++bool ptts_set_condition(PttsHandle *h, const char *name, float value);
+ /// Seed the sampling from every ptts_speak on until it is set again: on the same device and model,
+ /// the same seed gives the same audio, another seed another take of the same text.
+ void ptts_set_seed(PttsHandle *h, uint64_t seed);
+diff --git a/ptts-ffi/src/coreml.rs b/ptts-ffi/src/coreml.rs
+index ac75217..6e6f416 100644
+--- a/ptts-ffi/src/coreml.rs
++++ b/ptts-ffi/src/coreml.rs
+@@ -130,6 +130,11 @@ impl Engine {
+         self.phonon.set_temperature(temperature);
+     }
+ 
++    /// Conditions are fixed in the exported bundle (`export_coreml --condition`).
++    pub fn set_condition(&mut self, _name: &str, _value: f32) -> Result<(), String> {
++        Err("conditions are fixed in the Core ML bundle; export it with --condition".into())
++    }
++
+     /// Seed the sampling from the next utterance on.
+     pub fn set_seed(&mut self, seed: u64) {
+         self.phonon.set_seed(seed);
+diff --git a/ptts-ffi/src/cpu.rs b/ptts-ffi/src/cpu.rs
+index 7118f14..c287cd8 100644
+--- a/ptts-ffi/src/cpu.rs
++++ b/ptts-ffi/src/cpu.rs
+@@ -9,6 +9,7 @@ use crate::{PTTS_UNIT_CPU, PttsResult};
+ use ptts::checkpoint::read_config;
+ use ptts::preprocess::Normalize;
+ use ptts::synth::{DeviceKind, Quant, SpeechOptions, Synth, SynthBuilder};
++use std::collections::HashMap;
+ use std::path::Path;
+ 
+ /// Weight files tried in order, with the format each loads as.
+@@ -23,6 +24,8 @@ pub struct Engine {
+     /// Left `None`, the builder's defaults.
+     temperature: Option<f32>,
+     seed: Option<u64>,
++    /// Conditioner values set so far, by name; the rest keep their defaults.
++    conditions: HashMap<String, String>,
+     /// Applied here rather than by `synth`, which is built with `Normalize::OFF`, so that
+     /// `set_language` can change it without a reload. `Synth` applies it first thing anyway.
+     normalize: Normalize,
+@@ -62,6 +65,7 @@ impl Engine {
+             voice: synth.default_voice(),
+             temperature: None,
+             seed: None,
++            conditions: HashMap::new(),
+             normalize,
+             synth,
+             frame_size,
+@@ -101,6 +105,16 @@ impl Engine {
+         self.temperature = Some(temperature);
+     }
+ 
++    /// Set one of the checkpoint's conditioners, e.g. `duration_delta` for the speaking rate,
++    /// from the next utterance on. No reload: the summed condition vector is recomputed.
++    pub fn set_condition(&mut self, name: &str, value: f32) -> Result<(), String> {
++        let mut next = self.conditions.clone();
++        next.insert(name.to_string(), value.to_string());
++        self.synth.set_conditions(next.clone()).map_err(|e| e.to_string())?;
++        self.conditions = next;
++        Ok(())
++    }
++
+     /// Seed the sampling from the next utterance on.
+     pub fn set_seed(&mut self, seed: u64) {
+         self.seed = Some(seed);
+diff --git a/ptts-ffi/src/lib.rs b/ptts-ffi/src/lib.rs
+index 1ed1124..89daeab 100644
+--- a/ptts-ffi/src/lib.rs
++++ b/ptts-ffi/src/lib.rs
+@@ -286,6 +286,34 @@ fn check_temperature(temperature: f32) -> Result<(), String> {
+     Ok(())
+ }
+ 
++/// Set one of the checkpoint's conditioners by name from the next `ptts_speak` on, e.g.
++/// `duration_delta`: negative speaks faster, positive slower, 0 is the default. Returns false
++/// for a name the checkpoint lacks or a value that is not finite; see `ptts_last_error`.
++///
++/// # Safety
++/// `h` must come from `ptts_new`, and `name` must be a NUL-terminated string.
++#[unsafe(no_mangle)]
++pub unsafe extern "C" fn ptts_set_condition(
++    h: *mut PttsHandle,
++    name: *const c_char,
++    value: f32,
++) -> bool {
++    let h = unsafe { &mut *h };
++    let name = unsafe { std::ffi::CStr::from_ptr(name) }.to_string_lossy().into_owned();
++    let result = if value.is_finite() {
++        h.engine.set_condition(&name, value)
++    } else {
++        Err(format!("condition {name} must be finite, got {value}"))
++    };
++    match result {
++        Ok(()) => true,
++        Err(e) => {
++            h.last_error = Some(c_string(&e));
++            false
++        }
++    }
++}
++
+ /// Seed the sampling from every `ptts_speak` on until it is set again: on the same device and
+ /// model, the same seed gives the same audio, another seed another take of the same text.
+ ///

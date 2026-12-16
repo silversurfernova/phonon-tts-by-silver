@@ -1,0 +1,12 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+# Signing keys and passwords never go in the repo.
+*.jks
+*.keystore
+signing.env
+# The upstream checkout made by engine/build-engine.sh
+engine/xn-ptts/

@@ -1,0 +1,1282 @@
+[
+{
+"id": "maeve",
+"name": "Maeve",
+"group": "British · Female",
+"english": true,
+"gender": "female",
+"description": "A sparky, attentive British English adult voice that gets to the point with a smile. Ideal for fast, efficient customer support and helpful voice assistants."
+},
+{
+"id": "freya",
+"name": "Freya",
+"group": "British · Female",
+"english": true,
+"gender": "female",
+"description": "A young British voice, glossy and confident with fast, girly chatter and bubbly sparkle, perfect for a friendly receptionist or assistant."
+},
+{
+"id": "pippa",
+"name": "Pippa",
+"group": "British · Female",
+"english": true,
+"gender": "female",
+"description": "A confident, upbeat British English adult voice with infectious energy. Perfect for proactive assistants and motivating customer success calls."
+},
+{
+"id": "elodie-rose",
+"name": "Elodie-Rose",
+"group": "British · Female",
+"english": true,
+"gender": "female",
+"description": "A young British voice with sharp, enthusiastic energy and crisp articulation, sparky and to the point for customer support and care."
+},
+{
+"id": "imogen",
+"name": "Imogen",
+"group": "British · Female",
+"english": true,
+"gender": "female",
+"description": "A bubbly, friendly British English adult voice that puts callers instantly at ease. Great for onboarding assistants and warm concierge interactions."
+},
+{
+"id": "lottie",
+"name": "Lottie",
+"group": "British · Female",
+"english": true,
+"gender": "female",
+"description": "Sparky and to the point, high forward energy with clean edges on the consonants and the range to drop low for one line then climb back."
+},
+{
+"id": "bryony",
+"name": "Bryony",
+"group": "British · Female",
+"english": true,
+"gender": "female",
+"description": "Full, rich mid-range tones, softly relaxed and spoken close to the mic, moving briskly with light pitch play."
+},
+{
+"id": "alfie",
+"name": "Alfie",
+"group": "British · Male",
+"english": true,
+"gender": "male",
+"description": "Punchy and forward, with crisp consonant attack and a pitch that lifts across a line, sitting high over a music bed."
+},
+{
+"id": "hugh",
+"name": "Hugh",
+"group": "British · Male",
+"english": true,
+"gender": "male",
+"description": "Soft and close, airy in texture, with lively pitch movement and an attentive, sincere delivery."
+},
+{
+"id": "edwin",
+"name": "Edwin",
+"group": "British · Male",
+"english": true,
+"gender": "male",
+"description": "Efficient and firm, sincere in attention, with tidy articulation that holds up at phone bandwidth."
+},
+{
+"id": "spencer",
+"name": "Spencer",
+"group": "British · Male",
+"english": true,
+"gender": "male",
+"description": "Light and airy, sitting a touch higher, with crisp consonants and a slow, patient delivery."
+},
+{
+"id": "toby",
+"name": "Toby",
+"group": "British · Male",
+"english": true,
+"gender": "male",
+"description": "A sparky, attentive British English adult voice that gets to the point with a smile. Ideal for fast, efficient customer support and helpful voice assistants."
+},
+{
+"id": "teddy",
+"name": "Teddy",
+"group": "British · Male",
+"english": true,
+"gender": "male",
+"description": "Sparky and close in, quick off the mark, with firm consonants and the range to drop right down for a clause then come back up."
+},
+{
+"id": "zoey",
+"name": "Zoey",
+"group": "American · Female",
+"english": true,
+"gender": "female",
+"description": "Playful, upbeat and Gen Z energy voice with a standard American accent. Perfect for engaging conversations!"
+},
+{
+"id": "juniper",
+"name": "Juniper",
+"group": "American · Female",
+"english": true,
+"gender": "female",
+"description": "Cheerful presence with real resonance under it, personable when the copy turns intimate and decisive on the final line."
+},
+{
+"id": "everly",
+"name": "Everly",
+"group": "American · Female",
+"english": true,
+"gender": "female",
+"description": "Rounded, soft-edged tone with gentle lift at the end of phrases and an easy, relaxed delivery."
+},
+{
+"id": "harper",
+"name": "Harper",
+"group": "American · Female",
+"english": true,
+"gender": "female",
+"description": "Modern, confident and friendly voice with a standard American accent."
+},
+{
+"id": "hadley",
+"name": "Hadley",
+"group": "American · Female",
+"english": true,
+"gender": "female",
+"description": "Settled, even-toned and genuinely kind, with crisp consonants that hold up over a handset."
+},
+{
+"id": "delia",
+"name": "Delia",
+"group": "American · Female",
+"english": true,
+"gender": "female",
+"description": "Low, grounded and quick to the point, with a sincerity that keeps an apology honest."
+},
+{
+"id": "easton",
+"name": "Easton",
+"group": "American · Male",
+"english": true,
+"gender": "male",
+"description": "Punchy and close in, with crisp consonant attack that cuts through a music bed and pitch that lifts across each line."
+},
+{
+"id": "micah",
+"name": "Micah",
+"group": "American · Male",
+"english": true,
+"gender": "male",
+"description": "Buoyant and high in energy, with a playful lift at the ends of phrases and clean attack that survives a loud mix."
+},
+{
+"id": "trevor",
+"name": "Trevor",
+"group": "American · Male",
+"english": true,
+"gender": "male",
+"description": "Buoyant energy over a resonant mid-low core, phrases landing softly and consonants cutting through a handset."
+},
+{
+"id": "russell",
+"name": "Russell",
+"group": "American · Male",
+"english": true,
+"gender": "male",
+"description": "A high-energy American adult voice that pushes and encourages with the intensity of someone who genuinely believes in you."
+},
+{
+"id": "preston",
+"name": "Preston",
+"group": "American · Male",
+"english": true,
+"gender": "male",
+"description": "Trim, focused delivery with clean edges on every consonant and a steady, low-set core that carries through phone bandwidth."
+},
+{
+"id": "miles",
+"name": "Miles",
+"group": "American · Male",
+"english": true,
+"gender": "male",
+"description": "Resonant and decisive, with genuine dynamic range, dropping right down for one clause then driving back up."
+},
+{
+"id": "captain-silas-blackwater",
+"name": "Captain Silas Blackwater",
+"group": "Characters",
+"english": true,
+"gender": "",
+"description": "An old British pirate captain from the West Country, around sixty. Deep, gravelly and booming, rolling his Rs, salt-cracked from decades of shouting over gales. Roguish and hearty, with a wicked chuckle under every boast."
+},
+{
+"id": "morwenna-of-the-deep",
+"name": "Morwenna of the Deep",
+"group": "Characters",
+"english": true,
+"gender": "",
+"description": "A sultry, seductive woman in her thirties. Low, husky alto, close to the microphone and almost whispered, slow and languid, purring, with a warm knowing smile in every word. Intimate, flirtatious and teasing, like a late-night torch singer luring someone closer, with a hint of danger underneath."
+},
+{
+"id": "old-mortlake",
+"name": "Old Mortlake",
+"group": "Characters",
+"english": true,
+"gender": "",
+"description": "An elderly gravedigger in a Victorian churchyard. Low, raspy and half whispered, melancholic, with heavy pauses that let every word settle like dirt on a coffin lid."
+},
+{
+"id": "azgorath",
+"name": "Azgorath",
+"group": "Characters",
+"english": true,
+"gender": "",
+"description": "An enormous ancient demon. A cavernous, impossibly deep bass voice that rumbles like stone grinding in a crypt, with a dry rasping edge and a faint hiss on every s. Calm, slow and amused, never shouting, every syllable set down deliberately, menace held under perfect control."
+},
+{
+"id": "fennick-the-young-elf",
+"name": "Fennick the Young Elf",
+"group": "Characters",
+"english": true,
+"gender": "",
+"description": "A curious, kind-hearted elf boy of about ten. A natural child's voice in a warm, soft middle range, never squeaky or shrill, earnest and wide-eyed, a little breathless with excitement, speaking quickly when amazed. Clean, close studio recording with no background noise or hiss."
+},
+{
+"id": "the-thing-under-the-stairs",
+"name": "The Thing Under the Stairs",
+"group": "Characters",
+"english": true,
+"gender": "",
+"description": "A monstrous creature lurking in the dark. Gravelly, breathy and pitched near the floor, a threatening growl that stays quiet to stay frightening, with a slow mocking sneer."
+},
+{
+"id": "vyrmathrax-the-ancient",
+"name": "Vyrmathrax the Ancient",
+"group": "Characters",
+"english": true,
+"gender": "",
+"description": "An ancient dragon, thousands of years old. Very low and resonant, deep chest weight with gravel at the bottom of the register, slow and controlled with long pauses, dry and offhand, with the flat calm of something far too old to be impressed."
+},
+{
+"id": "grub-the-ogre",
+"name": "Grub the Ogre",
+"group": "Characters",
+"english": true,
+"gender": "",
+"description": "A big, good-natured ogre who lives under a bridge. Gruff and grainy, rumbling low end, heavy chest resonance, slow lumbering rhythm with loose rounded words, and warm humour sitting just under the grumble."
+},
+{
+"id": "master-aldric",
+"name": "Master Aldric",
+"group": "Characters",
+"english": true,
+"gender": "",
+"description": "A wise old British wizard, around eighty. Rich and resonant with an aged grain, warm and kindly, deliberate pace with weighted pauses before the words that matter, able to rise into a ringing incantation."
+},
+{
+"id": "the-snow-queen",
+"name": "The Snow Queen",
+"group": "Characters",
+"english": true,
+"gender": "",
+"description": "A regal, cold-hearted queen of ice. A cool, crystalline mezzo voice, poised and elegant, precise articulation, unhurried and quietly commanding, with an enigmatic chill and a faint smile that never warms."
+},
+{
+"id": "sir-bramwell",
+"name": "Sir Bramwell",
+"group": "Characters",
+"english": true,
+"gender": "",
+"description": "A brave but pompous English knight, middle-aged. Booming, plummy and theatrical, full of puffed-up self-importance, rolling grand phrases, with a comic wobble of nerves showing through the bravado."
+},
+{
+"id": "fairy-godmother",
+"name": "Fairy Godmother",
+"group": "Characters",
+"english": true,
+"gender": "",
+"description": "A kind fairy godmother, an older woman in her sixties. A low, warm, velvety alto voice, cosy and grandmotherly, unhurried and soothing, with a soft rich chuckle and a twinkle in every word. Gentle and reassuring, never high, never thin."
+},
+{
+"id": "no-mie",
+"name": "Noémie",
+"group": "French · Female",
+"english": false,
+"gender": "female",
+"description": "A young Parisian voice, warm and expressive with a quick playful pace and delicate high notes, a care specialist who stays bright and witty."
+},
+{
+"id": "coralie",
+"name": "Coralie",
+"group": "French · Female",
+"english": false,
+"gender": "female",
+"description": "A young Parisian voice, sweet and airy with fast, giggly girly charm, a bubbly assistant who makes every interaction feel light."
+},
+{
+"id": "tiphaine",
+"name": "Tiphaine",
+"group": "French · Female",
+"english": false,
+"gender": "female",
+"description": "Rounded, low-set tone with even phrasing and consonants that stay crisp through a handset."
+},
+{
+"id": "ma-lys",
+"name": "Maëlys",
+"group": "French · Female",
+"english": false,
+"gender": "female",
+"description": "A young French voice, energetic and enthusiastic with a welcoming, upbeat delivery, sparky and to the point for responsive support."
+},
+{
+"id": "orianne",
+"name": "Orianne",
+"group": "French · Female",
+"english": false,
+"gender": "female",
+"description": "Airy and higher-set, gently buoyant, with sincerity that holds through an apology."
+},
+{
+"id": "sol-ne",
+"name": "Solène",
+"group": "French · Female",
+"english": false,
+"gender": "female",
+"description": "A young French voice, bright and high-pitched, warm and enthusiastic at a lively pace, a receptionist who greets everyone with delight."
+},
+{
+"id": "ninon",
+"name": "Ninon",
+"group": "French · Female",
+"english": false,
+"gender": "female",
+"description": "Pitch that moves across a sentence, a rounded mid tone and a sense of humour kept well in check."
+},
+{
+"id": "lilou",
+"name": "Lilou",
+"group": "French · Female",
+"english": false,
+"gender": "female",
+"description": "A young Parisian voice, buoyant and tender with rippling laughter, a light-hearted support voice that smiles while it helps."
+},
+{
+"id": "h-l-ne",
+"name": "Hélène",
+"group": "French · Female",
+"english": false,
+"gender": "female",
+"description": "Deep and resonant, carrying authority through steadiness rather than volume, with diction that survives raised playback speed."
+},
+{
+"id": "augustin",
+"name": "Augustin",
+"group": "French · Male",
+"english": false,
+"gender": "male",
+"description": "A curious, animated French adult voice that lights up when sharing an unexpected fact. Perfect for geeky explainers and trivia-driven dialogue."
+},
+{
+"id": "arnaud",
+"name": "Arnaud",
+"group": "French · Male",
+"english": false,
+"gender": "male",
+"description": "Low and firm, quick to the point, consonants holding their shape at phone bandwidth."
+},
+{
+"id": "jules",
+"name": "Jules",
+"group": "French · Male",
+"english": false,
+"gender": "male",
+"description": "A lively, expressive French adult voice that lights up around topics it loves. Great for animated recommendations and high-energy dialogue."
+},
+{
+"id": "baptiste",
+"name": "Baptiste",
+"group": "French · Male",
+"english": false,
+"gender": "male",
+"description": "Lively and expressive, with pitch that lifts and dips across a phrase and a playful edge to every line."
+},
+{
+"id": "lucien",
+"name": "Lucien",
+"group": "French · Male",
+"english": false,
+"gender": "male",
+"description": "Rounded and settled, phrases landing softly, with an apology that sounds genuinely meant and good news that sounds like good news."
+},
+{
+"id": "marius",
+"name": "Marius",
+"group": "French · Male",
+"english": false,
+"gender": "male",
+"description": "An energetic, well-poised French adult voice with the confident assurance of a natural closer. Ideal for sales pitches and high-conviction content."
+},
+{
+"id": "noa",
+"name": "Noa",
+"group": "Spanish · Female",
+"english": false,
+"gender": "female",
+"description": "A glossy, confident young Castilian Spanish voice with fast, girly charm and warmth, a bubbly assistant that makes every chat sparkle."
+},
+{
+"id": "luc-a-sol",
+"name": "Lucía-Sol",
+"group": "Spanish · Female",
+"english": false,
+"gender": "female",
+"description": "A bouncy, chipper young Castilian Spanish voice with a cute upward lilt, bringing playful energy to friendly reception and support."
+},
+{
+"id": "candela",
+"name": "Candela",
+"group": "Spanish · Female",
+"english": false,
+"gender": "female",
+"description": "An enthusiastic, bubbly young Castilian Spanish voice, animated like a beauty guru mid-tutorial, adding fun energy to customer care."
+},
+{
+"id": "celia",
+"name": "Celia",
+"group": "Spanish · Female",
+"english": false,
+"gender": "female",
+"description": "Sparky and forward, light on the air but firm on every consonant, landing the final line without pushing."
+},
+{
+"id": "alba",
+"name": "Alba",
+"group": "Spanish · Female",
+"english": false,
+"gender": "female",
+"description": "A sweet, expressive young Castilian Spanish voice, soft and girly with lively emphasis, sparky and to the point for efficient support."
+},
+{
+"id": "alicia",
+"name": "Alicia",
+"group": "Spanish · Female",
+"english": false,
+"gender": "female",
+"description": "Rounded and softly resonant, settling low in the range, with phrases that land gently and an apology that sounds genuinely meant."
+},
+{
+"id": "nerea",
+"name": "Nerea",
+"group": "Spanish · Female",
+"english": false,
+"gender": "female",
+"description": "Rounded, lightly resonant tone with gentle lift at the end of phrases and an even, relaxed delivery."
+},
+{
+"id": "marcos",
+"name": "Marcos",
+"group": "Spanish · Male",
+"english": false,
+"gender": "male",
+"description": "A confident, upbeat Peninsular Spanish adult voice with infectious energy. Perfect for proactive assistants and motivating customer success calls."
+},
+{
+"id": "borja",
+"name": "Borja",
+"group": "Spanish · Male",
+"english": false,
+"gender": "male",
+"description": "Resonant and punchy, driving a rhythmic read that cuts over a loud music bed and lands squarely on the brand name."
+},
+{
+"id": "iker",
+"name": "Iker",
+"group": "Spanish · Male",
+"english": false,
+"gender": "male",
+"description": "An easy-going, friendly Peninsular Spanish adult voice that puts callers instantly at ease. Great for onboarding assistants and warm concierge interactions."
+},
+{
+"id": "nuno",
+"name": "Nuno",
+"group": "Spanish · Male",
+"english": false,
+"gender": "male",
+"description": "Resonant and easy-going, with a relaxed mid-range delivery and a hint of playful lift at the end of phrases."
+},
+{
+"id": "izan",
+"name": "Izan",
+"group": "Spanish · Male",
+"english": false,
+"gender": "male",
+"description": "Crisp consonant attack, forward energy and a punchy delivery that sits on top of a music bed."
+},
+{
+"id": "guillermo",
+"name": "Guillermo",
+"group": "Spanish · Male",
+"english": false,
+"gender": "male",
+"description": "Low and resonant, settled in tone, with phrases that land softly and an apology that sounds genuinely meant."
+},
+{
+"id": "rebeca",
+"name": "Rebeca",
+"group": "Mexican Spanish · Female",
+"english": false,
+"gender": "female",
+"description": "Fuller and grounded in the low end, with hard consonant edges and a decisive punch saved for the brand name."
+},
+{
+"id": "regina",
+"name": "Regina",
+"group": "Mexican Spanish · Female",
+"english": false,
+"gender": "female",
+"description": "A confident, upbeat Mexican Spanish adult voice with the natural assurance of a closer. Ideal for proactive assistants and sales-led customer interactions."
+},
+{
+"id": "danae",
+"name": "Danae",
+"group": "Mexican Spanish · Female",
+"english": false,
+"gender": "female",
+"description": "Sparky and punchy, with a light, airy top end, clean attack on every word and a brisk rhythm that lands the brand name."
+},
+{
+"id": "azucena",
+"name": "Azucena",
+"group": "Mexican Spanish · Female",
+"english": false,
+"gender": "female",
+"description": "Weighted lower register with steady authority that comes from calm rather than volume, and diction that survives raised playback speed."
+},
+{
+"id": "jimena",
+"name": "Jimena",
+"group": "Mexican Spanish · Female",
+"english": false,
+"gender": "female",
+"description": "Crisp consonant attack and a forward, sparky delivery that sits over a music bed, with pitch that lifts and drops inside a single line."
+},
+{
+"id": "ximena",
+"name": "Ximena",
+"group": "Mexican Spanish · Female",
+"english": false,
+"gender": "female",
+"description": "A playful, expressive Mexican Spanish adult voice that turns everyday moments into stories. Great for engaging assistants and personable conversational AI."
+},
+{
+"id": "lalo",
+"name": "Lalo",
+"group": "Mexican Spanish · Male",
+"english": false,
+"gender": "male",
+"description": "Fuller and rounder low end, concise phrasing and a decisive drop on the last line, with range to pull back for one clause and push again."
+},
+{
+"id": "aldo",
+"name": "Aldo",
+"group": "Mexican Spanish · Male",
+"english": false,
+"gender": "male",
+"description": "Forward, close-miked energy with crisp consonant attack and pitch that climbs and drops across a line."
+},
+{
+"id": "yael",
+"name": "Yael",
+"group": "Mexican Spanish · Male",
+"english": false,
+"gender": "male",
+"description": "Close, ringing tone with a grin in it, dropping right down for one clause then climbing into the payoff."
+},
+{
+"id": "ulises",
+"name": "Ulises",
+"group": "Mexican Spanish · Male",
+"english": false,
+"gender": "male",
+"description": "Low and resonant, with a settled delivery and consonants that survive a handset."
+},
+{
+"id": "leonel",
+"name": "Leonel",
+"group": "Mexican Spanish · Male",
+"english": false,
+"gender": "male",
+"description": "Velvety and even tempered, sincere when an apology is due and genuinely pleased when the news is good."
+},
+{
+"id": "nico",
+"name": "Nico",
+"group": "Mexican Spanish · Male",
+"english": false,
+"gender": "male",
+"description": "Sparky and to the point, with clean articulation that cuts through a loud music bed and a brisk rhythm that follows the copy's beats."
+},
+{
+"id": "nele",
+"name": "Nele",
+"group": "German · Female",
+"english": false,
+"gender": "female",
+"description": "Rounded, open tone with gentle lift at the ends of phrases and an easy, flowing rhythm."
+},
+{
+"id": "jette",
+"name": "Jette",
+"group": "German · Female",
+"english": false,
+"gender": "female",
+"description": "An upbeat young German voice with a light girlish tone and warm bounce, a chipper assistant who keeps things moving with a smile."
+},
+{
+"id": "annika",
+"name": "Annika",
+"group": "German · Female",
+"english": false,
+"gender": "female",
+"description": "A sparky, attentive German adult voice that gets to the point with a smile. Ideal for fast, efficient customer support and helpful voice assistants."
+},
+{
+"id": "jule",
+"name": "Jule",
+"group": "German · Female",
+"english": false,
+"gender": "female",
+"description": "Open and cheerful, sitting high and close over music, with an airy lift that softens where the copy turns personal."
+},
+{
+"id": "lotta",
+"name": "Lotta",
+"group": "German · Female",
+"english": false,
+"gender": "female",
+"description": "High forward energy with a close, present tone and crisp consonant attack that cuts through a music bed, plus real lift on the punchline."
+},
+{
+"id": "josefine",
+"name": "Josefine",
+"group": "German · Female",
+"english": false,
+"gender": "female",
+"description": "Rounded and even in tone, sincere at the phrase ends, with consonants that hold up over a handset."
+},
+{
+"id": "svea",
+"name": "Svea",
+"group": "German · Female",
+"english": false,
+"gender": "female",
+"description": "Sparky and to the point, with clean consonant edges, brisk rhythm and a decisive drop on the final line."
+},
+{
+"id": "anton",
+"name": "Anton",
+"group": "German · Male",
+"english": false,
+"gender": "male",
+"description": "A vibrant, engaging German adult voice that makes every explanation feel personal. Built for product guides and walk-through assistants."
+},
+{
+"id": "mirko",
+"name": "Mirko",
+"group": "German · Male",
+"english": false,
+"gender": "male",
+"description": "Punchy and close-miked in feel, with hard edges on the consonants and a decisive drop on the final line."
+},
+{
+"id": "mats",
+"name": "Mats",
+"group": "German · Male",
+"english": false,
+"gender": "male",
+"description": "A sparky, attentive German adult voice that gets to the point with a smile. Ideal for fast, efficient customer support and helpful voice assistants."
+},
+{
+"id": "henrik",
+"name": "Henrik",
+"group": "German · Male",
+"english": false,
+"gender": "male",
+"description": "An easy-going, friendly German adult voice that puts callers instantly at ease. Great for onboarding assistants and warm concierge interactions."
+},
+{
+"id": "leon",
+"name": "Leon",
+"group": "German · Male",
+"english": false,
+"gender": "male",
+"description": "A bright, welcoming German adult voice with the warmth of a great receptionist. Perfect for greeting customers and friendly front-line support."
+},
+{
+"id": "mika",
+"name": "Mika",
+"group": "German · Male",
+"english": false,
+"gender": "male",
+"description": "Punchy and to the point, with a firm, resonant core, clean word endings and real snap between loud and quiet."
+},
+{
+"id": "manuela-lu",
+"name": "Manuela-Lu",
+"group": "Brazilian Portuguese · Female",
+"english": false,
+"gender": "female",
+"description": "A bright, sweet, chirpy young voice with breathless excitement and a constant smile, a warm receptionist who greets everyone like a friend."
+},
+{
+"id": "isadora",
+"name": "Isadora",
+"group": "Brazilian Portuguese · Female",
+"english": false,
+"gender": "female",
+"description": "An upbeat young voice with a light girlish tone and warm bounce, quick and to the point, ideal for efficient, caring customer service."
+},
+{
+"id": "d-bora",
+"name": "Débora",
+"group": "Brazilian Portuguese · Female",
+"english": false,
+"gender": "female",
+"description": "Low-set and resonant, with firm even phrasing and short decisive sentences."
+},
+{
+"id": "rafaela",
+"name": "Rafaela",
+"group": "Brazilian Portuguese · Female",
+"english": false,
+"gender": "female",
+"description": "A spirited young voice with bell-like clarity and joyful bounce, narrating like the best sleepover ever, a light, fun personal assistant."
+},
+{
+"id": "clarice",
+"name": "Clarice",
+"group": "Brazilian Portuguese · Female",
+"english": false,
+"gender": "female",
+"description": "Quiet authority in a deep, resonant lower range, even in dynamics and firm at the end of every sentence."
+},
+{
+"id": "fl-via",
+"name": "Flávia",
+"group": "Brazilian Portuguese · Female",
+"english": false,
+"gender": "female",
+"description": "Compact, resonant timbre with crisp consonants and focused, forward phrasing."
+},
+{
+"id": "davi",
+"name": "Davi",
+"group": "Brazilian Portuguese · Male",
+"english": false,
+"gender": "male",
+"description": "A confident, upbeat Brazilian Portuguese adult voice with infectious energy. Perfect for proactive assistants and motivating customer success calls."
+},
+{
+"id": "igor",
+"name": "Igor",
+"group": "Brazilian Portuguese · Male",
+"english": false,
+"gender": "male",
+"description": "Lifted and lively, pitch moving across a phrase, articulation quick and tidy."
+},
+{
+"id": "kau",
+"name": "Kauã",
+"group": "Brazilian Portuguese · Male",
+"english": false,
+"gender": "male",
+"description": "Sparky and close, with clean attack, brisk rhythm and a decisive push on the final clause that cuts over a loud music bed."
+},
+{
+"id": "vitor",
+"name": "Vitor",
+"group": "Brazilian Portuguese · Male",
+"english": false,
+"gender": "male",
+"description": "Lean and focused, with light pitch movement and a tidy rhythm that stays on point."
+},
+{
+"id": "ot-vio",
+"name": "Otávio",
+"group": "Brazilian Portuguese · Male",
+"english": false,
+"gender": "male",
+"description": "Low, chest-resonant and settled, with even dynamics and real pauses that hold a paragraph together."
+},
+{
+"id": "marcelo",
+"name": "Marcelo",
+"group": "Brazilian Portuguese · Male",
+"english": false,
+"gender": "male",
+"description": "Low and grounded, consonants firm, phrases short and sure of themselves."
+},
+{
+"id": "giulia",
+"name": "Giulia",
+"group": "Italian · Female",
+"english": false,
+"gender": "female",
+"description": "Confident, helpful Italian voice with a slightly rough, textured edge. Clear and direct, for support calls and order updates."
+},
+{
+"id": "martina",
+"name": "Martina",
+"group": "Italian · Female",
+"english": false,
+"gender": "female",
+"description": "Soft, gentle Italian voice, cheerful and upbeat without turning loud. Suits friendly support calls and booking confirmations."
+},
+{
+"id": "francesca",
+"name": "Francesca",
+"group": "Italian · Female",
+"english": false,
+"gender": "female",
+"description": "Light, airy Italian voice, patient and attentive, with a calm, easy rhythm. Suits customer support and account help."
+},
+{
+"id": "luca",
+"name": "Luca",
+"group": "Italian · Male",
+"english": false,
+"gender": "male",
+"description": "Steady, trustworthy Italian male voice, dry and direct without sounding cold. Suits account support and billing questions."
+},
+{
+"id": "matteo",
+"name": "Matteo",
+"group": "Italian · Male",
+"english": false,
+"gender": "male",
+"description": "Light, airy Italian male voice, higher than most, confident and helpful. A bright fit for customer support and quick answers."
+},
+{
+"id": "corrado",
+"name": "Corrado",
+"group": "Italian · Male",
+"english": false,
+"gender": "male",
+"description": "Calm and reassuring, with a slightly husky texture and a steady, even pace that keeps calls easy to follow."
+},
+{
+"id": "asma",
+"name": "Asma",
+"group": "Arabic · Female",
+"english": false,
+"gender": "female",
+"description": "Bright, clear and smooth Standard Arabic voice in a higher register, warm and friendly. Fits customer service, bookings and conversational assistants."
+},
+{
+"id": "zainab",
+"name": "Zainab",
+"group": "Arabic · Female",
+"english": false,
+"gender": "female",
+"description": "Dark, weighty Standard Arabic voice, calm and reassuring. A composed sound for customer service, refunds and serious account matters."
+},
+{
+"id": "tala",
+"name": "Tala",
+"group": "Arabic · Female",
+"english": false,
+"gender": "female",
+"description": "Slightly husky with a lower pitch, steady and genuinely friendly."
+},
+{
+"id": "ammar",
+"name": "Ammar",
+"group": "Arabic · Male",
+"english": false,
+"gender": "male",
+"description": "Warm, rounded Standard Arabic voice, patient and attentive at a mid-range pitch. Suits support lines and careful step-by-step help."
+},
+{
+"id": "bilal",
+"name": "Bilal",
+"group": "Arabic · Male",
+"english": false,
+"gender": "male",
+"description": "Warm, rounded Standard Arabic voice, polite and composed. Suits formal customer support, greetings and calls that need courtesy."
+},
+{
+"id": "suhaib",
+"name": "Suhaib",
+"group": "Arabic · Male",
+"english": false,
+"gender": "male",
+"description": "Textured, slightly rough Standard Arabic voice, warm and friendly. A characterful sound for customer service and conversational agents."
+},
+{
+"id": "neha",
+"name": "Neha",
+"group": "Hindi · Female",
+"english": false,
+"gender": "female",
+"description": "Soft, gentle Standard Hindi voice with a patient, attentive manner. Calm and easy to follow, suited to support calls that need care."
+},
+{
+"id": "priya",
+"name": "Priya",
+"group": "Hindi · Female",
+"english": false,
+"gender": "female",
+"description": "Bright, welcoming Standard Hindi voice, lower than most, with a dry, direct delivery. Clear and approachable, suited to customer support calls."
+},
+{
+"id": "shreya",
+"name": "Shreya",
+"group": "Hindi · Female",
+"english": false,
+"gender": "female",
+"description": "Breathy, unhurried Standard Hindi voice with a patient, attentive manner. Soft and reassuring, made for customer service and step by step help."
+},
+{
+"id": "siddharth",
+"name": "Siddharth",
+"group": "Hindi · Male",
+"english": false,
+"gender": "male",
+"description": "Warm, friendly Standard Hindi voice with a rich, resonant tone and an easy, positive manner. Suited to customer service and conversational assistants."
+},
+{
+"id": "aditya",
+"name": "Aditya",
+"group": "Hindi · Male",
+"english": false,
+"gender": "male",
+"description": "Deep, low Standard Hindi voice with a steady, dry and direct delivery. Confident and trustworthy, suited to support lines where clear answers matter."
+},
+{
+"id": "rahul",
+"name": "Rahul",
+"group": "Hindi · Male",
+"english": false,
+"gender": "male",
+"description": "Soft, gentle Standard Hindi voice with a steady, trustworthy manner. Warm without being loud, suited to customer support and everyday help."
+},
+{
+"id": "lovisa",
+"name": "Lovisa",
+"group": "Swedish · Female",
+"english": false,
+"gender": "female",
+"description": "Warm, friendly Swedish voice, clear and smooth, with an easy manner. Suits customer service calls and conversational assistants."
+},
+{
+"id": "maja",
+"name": "Maja",
+"group": "Swedish · Female",
+"english": false,
+"gender": "female",
+"description": "Bright, crisp Swedish voice with a calm and reassuring tone. Clear on the phone, suited to support lines, bookings and service calls."
+},
+{
+"id": "saga",
+"name": "Saga",
+"group": "Swedish · Female",
+"english": false,
+"gender": "female",
+"description": "Slightly lower in pitch, attentive and patient, she listens before she answers and never rushes."
+},
+{
+"id": "mattias",
+"name": "Mattias",
+"group": "Swedish · Male",
+"english": false,
+"gender": "male",
+"description": "Calm and reassuring in a mid-high register, he keeps an even pace that settles frustrated callers quickly."
+},
+{
+"id": "gustav",
+"name": "Gustav",
+"group": "Swedish · Male",
+"english": false,
+"gender": "male",
+"description": "Warm, friendly Swedish male voice, clear, smooth and noticeably higher than most. Suits support calls and assistants."
+},
+{
+"id": "fredrik",
+"name": "Fredrik",
+"group": "Swedish · Male",
+"english": false,
+"gender": "male",
+"description": "Lower and steady, with a calm, reassuring manner that makes problems sound solvable."
+},
+{
+"id": "yerin",
+"name": "Yerin",
+"group": "Korean · Female",
+"english": false,
+"gender": "female",
+"description": "Friendly and attentive in a mid-high register, silky and steady throughout. Suits customer service lines, reservation desks and first-contact support."
+},
+{
+"id": "mijin",
+"name": "Mijin",
+"group": "Korean · Female",
+"english": false,
+"gender": "female",
+"description": "Light and conversational, with a higher tone that keeps listeners company. For podcasts, vlogs and talk shows."
+},
+{
+"id": "hyesun",
+"name": "Hyesun",
+"group": "Korean · Female",
+"english": false,
+"gender": "female",
+"description": "Low and composed, with crisp articulation. The Korean voice for corporate messages, briefings and announcements."
+},
+{
+"id": "hyunwoo",
+"name": "Hyunwoo",
+"group": "Korean · Male",
+"english": false,
+"gender": "male",
+"description": "Mid-high and slightly husky, with a gentle, poised read that lets each line breathe."
+},
+{
+"id": "jinwoo",
+"name": "Jinwoo",
+"group": "Korean · Male",
+"english": false,
+"gender": "male",
+"description": "Measured and attentive, the agent who walks callers through each step without rushing."
+},
+{
+"id": "kyungmin",
+"name": "Kyungmin",
+"group": "Korean · Male",
+"english": false,
+"gender": "male",
+"description": "Deep, calm and reassuring. Suited to support lines, account issues and calls that need patience."
+},
+{
+"id": "karolina",
+"name": "Karolina",
+"group": "Polish · Female",
+"english": false,
+"gender": "female",
+"description": "Friendly and attentive, with a silky lower tone and a steady pace that keeps callers at ease. Designed for customer support lines and help desks."
+},
+{
+"id": "marta",
+"name": "Marta",
+"group": "Polish · Female",
+"english": false,
+"gender": "female",
+"description": "Relaxed and conversational, like a host chatting with a guest. Suits podcasts, talk shows and explainers."
+},
+{
+"id": "natalia",
+"name": "Natalia",
+"group": "Polish · Female",
+"english": false,
+"gender": "female",
+"description": "Unhurried and natural, the Polish voice for long-form talk, interviews and episode intros."
+},
+{
+"id": "pawe",
+"name": "Paweł",
+"group": "Polish · Male",
+"english": false,
+"gender": "male",
+"description": "Patient and reassuring, with a higher tone. Works for customer support, claims and order tracking."
+},
+{
+"id": "ukasz",
+"name": "Łukasz",
+"group": "Polish · Male",
+"english": false,
+"gender": "male",
+"description": "Poised and evocative, made for documentaries, nature films and slow, thoughtful narration."
+},
+{
+"id": "micha",
+"name": "Michał",
+"group": "Polish · Male",
+"english": false,
+"gender": "male",
+"description": "Low, composed and easy to trust. Brings calm to complaints, billing questions and service calls."
+},
+{
+"id": "ingrid",
+"name": "Ingrid",
+"group": "Dutch · Female",
+"english": false,
+"gender": "female",
+"description": "Easygoing and chatty, with a higher, lively tone. Made for podcasts, interviews and long conversations."
+},
+{
+"id": "eva",
+"name": "Eva",
+"group": "Dutch · Female",
+"english": false,
+"gender": "female",
+"description": "Attentive and upbeat, with a higher tone that keeps service calls light. Fits help desks, bookings and order updates."
+},
+{
+"id": "annemiek",
+"name": "Annemiek",
+"group": "Dutch · Female",
+"english": false,
+"gender": "female",
+"description": "Crisp and composed, with a mid-high register and polished articulation that keeps every figure easy to follow."
+},
+{
+"id": "thijs",
+"name": "Thijs",
+"group": "Dutch · Male",
+"english": false,
+"gender": "male",
+"description": "Calm and patient, a higher-pitched Dutch agent who explains things one step at a time."
+},
+{
+"id": "rutger",
+"name": "Rutger",
+"group": "Dutch · Male",
+"english": false,
+"gender": "male",
+"description": "Reassuring and measured. Built for support lines, account questions and calls that need a level head."
+},
+{
+"id": "maarten",
+"name": "Maarten",
+"group": "Dutch · Male",
+"english": false,
+"gender": "male",
+"description": "Low and silky, this composed voice speaks at an even pace and sounds steady from greeting to goodbye."
+},
+{
+"id": "emmi",
+"name": "Emmi",
+"group": "Finnish · Female",
+"english": false,
+"gender": "female",
+"description": "Cheerful, upbeat young Finnish voice with a bright, crisp sound. Lively and easy to follow, suited to friendly support chats and order updates."
+},
+{
+"id": "aino",
+"name": "Aino",
+"group": "Finnish · Female",
+"english": false,
+"gender": "female",
+"description": "Bright, welcoming young Finnish voice with a dry, direct delivery that sits a little low. Clear and efficient for customer service lines."
+},
+{
+"id": "sami",
+"name": "Sami",
+"group": "Finnish · Male",
+"english": false,
+"gender": "male",
+"description": "Rich, resonant Finnish voice pitched on the higher side, calm and reassuring. Warm presence for customer service calls and friendly conversation."
+},
+{
+"id": "petri",
+"name": "Petri",
+"group": "Finnish · Male",
+"english": false,
+"gender": "male",
+"description": "Calm and reassuring, pitched mid-high with a silky, steady delivery that keeps routine calls pleasant."
+},
+{
+"id": "juha",
+"name": "Juha",
+"group": "Finnish · Male",
+"english": false,
+"gender": "male",
+"description": "Calm Finnish voice with a soft, breathy texture and a reassuring manner. Relaxed and approachable for customer service and conversational support."
+},
+{
+"id": "hanne",
+"name": "Hanne",
+"group": "Norwegian · Female",
+"english": false,
+"gender": "female",
+"description": "Warm, friendly young Norwegian voice, clear and smooth with an easy manner. Pleasant for customer service and conversational support."
+},
+{
+"id": "marte",
+"name": "Marte",
+"group": "Norwegian · Female",
+"english": false,
+"gender": "female",
+"description": "Bright, welcoming young Norwegian voice with a warm, rounded tone. Friendly and inviting for support calls and customer chats."
+},
+{
+"id": "eirik",
+"name": "Eirik",
+"group": "Norwegian · Male",
+"english": false,
+"gender": "male",
+"description": "Low, dry Norwegian voice with a calm, direct delivery. Clear and steady for support lines, troubleshooting and account help."
+},
+{
+"id": "morten",
+"name": "Morten",
+"group": "Norwegian · Male",
+"english": false,
+"gender": "male",
+"description": "Warm, friendly Norwegian voice, clear and smooth with an easy delivery. Approachable for customer support and everyday conversation."
+},
+{
+"id": "kjetil",
+"name": "Kjetil",
+"group": "Norwegian · Male",
+"english": false,
+"gender": "male",
+"description": "Calm, reassuring Norwegian voice with a rough, textured sound. Grounded and steady for customer service calls and support lines."
+},
+{
+"id": "yui",
+"name": "Yui",
+"group": "Japanese · Female",
+"english": false,
+"gender": "female",
+"description": "Calm, reassuring Standard Japanese voice, lower than most, with a dry, direct delivery. Composed and clear, suited to support lines."
+},
+{
+"id": "rina",
+"name": "Rina",
+"group": "Japanese · Female",
+"english": false,
+"gender": "female",
+"description": "Bright, welcoming Standard Japanese voice with a dry, direct delivery and a friendly edge. Suited to everyday customer support and quick, clear help."
+},
+{
+"id": "haruka",
+"name": "Haruka",
+"group": "Japanese · Female",
+"english": false,
+"gender": "female",
+"description": "Cheerful, upbeat Standard Japanese voice with a darker, fuller tone than most. Lively and friendly, suited to customer service and assistants."
+},
+{
+"id": "kenji",
+"name": "Kenji",
+"group": "Japanese · Male",
+"english": false,
+"gender": "male",
+"description": "Light, soft and gentle Standard Japanese voice with a steady, trustworthy manner. Kind and polite, suited to customer service calls and everyday help."
+},
+{
+"id": "takumi",
+"name": "Takumi",
+"group": "Japanese · Male",
+"english": false,
+"gender": "male",
+"description": "High, textured Standard Japanese voice with a slightly rough edge and a steady, trustworthy manner. Suited to support lines and helpful phone agents."
+},
+{
+"id": "haruto",
+"name": "Haruto",
+"group": "Japanese · Male",
+"english": false,
+"gender": "male",
+"description": "Warm, friendly Standard Japanese voice, low, clear and smooth. Calm and approachable, suited to customer support calls and conversational assistants."
+}
+]

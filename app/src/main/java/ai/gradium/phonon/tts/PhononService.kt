@@ -105,6 +105,24 @@ class PhononService : TextToSpeechService() {
             }
             return true
         }
+        // Slow phones make speech slower than it plays: hold back just enough that the rest keeps
+        // up, so it plays in one go instead of stuttering. 0 on phones that keep up (no wait).
+        val hold = Smooth.holdMs(this, text.length)
+        val held = ArrayList<FloatArray>()
+        var heldMs = 0.0
+        var playing = hold <= 0.0
+        var playAt = -1L   // when playback started, for the log
+        fun out(pcm: FloatArray): Boolean {
+            if (playing) return send(pcm)
+            held += pcm
+            heldMs += pcm.size * 1000.0 / SAMPLE_RATE
+            if (heldMs < hold) return true
+            playing = true
+            playAt = System.nanoTime()
+            for (p in held) if (!send(p)) return false
+            held.clear()
+            return true
+        }
         val rate = rateFor(request.speechRate)
         val stretch = if (kotlin.math.abs(rate - 1f) < 0.01f) null else Sonic(SAMPLE_RATE, 1).apply { speed = rate }
         try {
@@ -117,14 +135,17 @@ class PhononService : TextToSpeechService() {
                 model.tts.speak(text) { pcm ->
                     if (first < 0) first = System.nanoTime() - t0
                     samples += pcm.size
-                    !stopped && send(stretch?.let { it.writeFloatToStream(pcm, pcm.size); drain(it) } ?: pcm)
+                    !stopped && out(stretch?.let { it.writeFloatToStream(pcm, pcm.size); drain(it) } ?: pcm)
                 }
             }
-            stretch?.let { if (!stopped) { it.flushStream(); send(drain(it)) } }
+            stretch?.let { if (!stopped) { it.flushStream(); out(drain(it)) } }
+            if (!stopped && !playing) { playAt = System.nanoTime(); for (p in held) if (!send(p)) break }   // shorter than guessed
             val total = (System.nanoTime() - t0) / 1e6
             val audio = samples * 1000.0 / SAMPLE_RATE
-            Log.i(TAG, "voice=${speaker ?: "default"} speed=%.2f first audio %.0f ms, total %.0f ms, audio %.0f ms, RTF %.3f: %s"
-                .format(rate, first / 1e6, total, audio, if (audio > 0) total / audio else 0.0, text))
+            Log.i(TAG, "voice=${speaker ?: "default"} speed=%.2f first audio %.0f ms, total %.0f ms, audio %.0f ms, RTF %.3f, held %.0f ms, playing from %.0f ms: %s"
+                .format(rate, first / 1e6, total, audio, if (audio > 0) total / audio else 0.0, hold.coerceAtLeast(0.0),
+                    if (playAt > 0) (playAt - t0) / 1e6 else first / 1e6, text))
+            if (!stopped) Smooth.learn(this, text.length, total, audio)
             callback.done()
         } catch (e: Exception) {
             Log.e(TAG, "synthesis failed", e)

@@ -5,6 +5,7 @@ package ai.gradium.phonon
 import com.sun.jna.Callback
 import com.sun.jna.Library
 import com.sun.jna.Native
+import com.sun.jna.NativeLong
 import com.sun.jna.Pointer
 import com.sun.jna.Structure
 
@@ -30,7 +31,7 @@ class PhononTTS(modelDir: String, lang: String) : AutoCloseable {
     // A field rather than a local, so the callback outlives every call that hands it to native code.
     private val onFrame = Lib.FrameFn { pcm, n, _ ->
         try {
-            onAudio(pcm.getFloatArray(0, n.toInt()))
+            onAudio(pcm.getFloatArray(0, n.toInt()))   // n: NativeLong, the size_t of this CPU
         } catch (t: Throwable) {
             thrown = t
             false
@@ -117,11 +118,14 @@ class PhononTTS(modelDir: String, lang: String) : AutoCloseable {
         if (ok.toInt() == 0) throw IllegalStateException(lib.ptts_last_error(handle))
     }
 
-    /** One utterance's timings: `PttsResult` in ptts.h, whose `size_t` is a `Long` on 64 bits. */
+    /**
+     * One utterance's timings: `PttsResult` in ptts.h. Its `size_t` is a [NativeLong]: 32 bits on
+     * armeabi-v7a and x86, 64 on arm64-v8a and x86_64 (a C `long` is as wide as `size_t` on Android).
+     */
     @Structure.FieldOrder("frames", "samples", "ttfaMs", "totalMs")
     class Result : Structure() {
         @JvmField var frames: Int = 0
-        @JvmField var samples: Long = 0
+        @JvmField var samples: NativeLong = NativeLong(0)
         @JvmField var ttfaMs: Double = 0.0
         @JvmField var totalMs: Double = 0.0
     }
@@ -142,9 +146,13 @@ class PhononTTS(modelDir: String, lang: String) : AutoCloseable {
         fun ptts_last_error(h: Pointer?): String?
         fun ptts_free(h: Pointer)
 
-        /** `PttsFrameFn`. `n` is a `size_t`, 64 bits on both ABIs `build.sh` makes. */
+        /**
+         * `PttsFrameFn`. `n` is a `size_t`, so a [NativeLong]: a `Long` here was right only on 64-bit
+         * CPUs. On 32-bit ARM it read `n` from the wrong registers (the null `user`), so every piece
+         * of audio arrived as 0 samples and nothing was heard (Galaxy J7, 2026-12-26).
+         */
         fun interface FrameFn : Callback {
-            fun invoke(pcm: Pointer, n: Long, user: Pointer?): Boolean
+            fun invoke(pcm: Pointer, n: NativeLong, user: Pointer?): Boolean
         }
     }
 

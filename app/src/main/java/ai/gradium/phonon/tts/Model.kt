@@ -69,7 +69,7 @@ private fun languagesOf(dir: File): List<String> {
 private fun open(dir: File): Loaded {
     val languages = languagesOf(dir)
     // Before the first load: the library's thread pool reads it once. One thread per core is too
-    // many on phones that mix fast and slow cores. A value already set wins.
+    // many on phones that mix fast and slow cores, so those get 2 (defaultThreads). A value already set wins.
     // Local build: `adb shell setprop debug.phonon.threads N` overrides the count, for measuring.
     val threads = try {
         Class.forName("android.os.SystemProperties").getMethod("get", String::class.java)
@@ -77,9 +77,24 @@ private fun open(dir: File): Loaded {
     } catch (e: Exception) {
         ""
     }
-    Os.setenv("RAYON_NUM_THREADS", threads.toIntOrNull()?.toString() ?: "2", true)
+    Os.setenv("RAYON_NUM_THREADS", threads.toIntOrNull()?.toString() ?: defaultThreads().toString(), true)
     android.util.Log.i("PhononModel", "RAYON_NUM_THREADS=" + Os.getenv("RAYON_NUM_THREADS"))
     // Text is normalized per request with setLanguage; this is only the first one.
     val tts = PhononTTS(dir.path, languages.firstOrNull() ?: "none")
     return Loaded(tts, tts.voices, languages)
+}
+
+/**
+ * Threads for the engine. Phones that mix fast and slow cores: 2, the fast ones. Phones whose
+ * cores all run at the same top speed (older 32-bit phones, e.g. the Galaxy J7's eight equal
+ * cores): all of them, up to 8. On the J7 that is 8.0 s instead of 12.7 s for a 2.7 s sentence.
+ * Unknown core speeds: 2, as before.
+ */
+private fun defaultThreads(): Int {
+    val cores = Runtime.getRuntime().availableProcessors()
+    val speeds = (0 until cores).map {
+        try { File("/sys/devices/system/cpu/cpu$it/cpufreq/cpuinfo_max_freq").readText().trim().toLong() } catch (e: Exception) { -1L }
+    }
+    val equal = cores > 2 && speeds.none { it <= 0 } && speeds.distinct().size == 1
+    return if (equal) cores.coerceAtMost(8) else 2
 }
